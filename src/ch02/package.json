@@ -1,0 +1,14 @@
+{
+  "name": "ccfs-ch02-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude Code 启动流程的最小可运行示例 (对应 ch02-bootstrap)",
+  "main": "cli.js",
+  "scripts": {
+    "version": "node cli.js --version",
+    "help": "node cli.js --help",
+    "mcp": "node cli.js mcp list",
+    "demo": "CCFS_NO_TRUST=1 node cli.js -p 'fix the bug'",
+    "repl": "CCFS_NO_TRUST=1 node cli.js"
+  }
+}

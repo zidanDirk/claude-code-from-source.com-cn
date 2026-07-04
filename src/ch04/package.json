@@ -1,0 +1,11 @@
+{
+  "name": "ccfs-ch04-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude Code API Layer 的最小可运行示例 (对应 ch04-api-layer)",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js",
+    "demo": "node demo.js"
+  }
+}

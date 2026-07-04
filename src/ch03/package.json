@@ -1,0 +1,13 @@
+{
+  "name": "ccfs-ch03-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude Code 两层 State 架构的最小可运行示例 (对应 ch03-state)",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js",
+    "demo": "node demo.js",
+    "latch": "node demo-latch.js",
+    "model": "node demo-model-change.js"
+  }
+}
