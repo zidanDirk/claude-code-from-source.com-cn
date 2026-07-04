@@ -1,0 +1,12 @@
+{
+  "name": "ccfs-ch06-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude Code Tools 14 步 pipeline 的最小可运行示例 (对应 ch06-tools)",
+  "main": "src/demo.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "demo": "node src/demo.js",
+    "pipeline": "node src/demo-pipeline.js"
+  }
+}
